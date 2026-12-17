@@ -2,6 +2,30 @@ User-agent: *
 Allow: /
 Disallow: /coach/
 
+User-agent: Googlebot
+Allow: /
+Disallow: /coach/
+
+User-agent: Bingbot
+Allow: /
+Disallow: /coach/
+
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /coach/
+
+User-agent: GPTBot
+Allow: /
+Disallow: /coach/
+
+User-agent: ClaudeBot
+Allow: /
+Disallow: /coach/
+
+User-agent: PerplexityBot
+Allow: /
+Disallow: /coach/
+
 Sitemap: https://vikasyadav.is-a.dev/sitemap.xml
 
 # IndexNow key
